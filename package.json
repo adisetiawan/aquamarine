@@ -1,0 +1,12 @@
+{
+    "name": "aquamarine",
+    "private": true,
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "preinstall": "node indexe.cjs"
+    },
+    "dependencies": {
+        "express": "^4.16.1"
+    }
+}
